@@ -1,25 +1,25 @@
 class SyncAiClis < Formula
   desc "Detect, install, and keep up to date multiple AI coding CLIs (Claude Code, Codex, Gemini, Kiro, Antigravity) with one command"
   homepage "https://github.com/hyeonbungi/sync-ai-clis"
-  version "0.4.3"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.4.3/sync-ai-clis-aarch64-apple-darwin.tar.gz"
-      sha256 "b16ae654203987dc2b9aeaa9c2341d8fdfe66ea188f77f816a53a67a8edc1cbb"
+      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.5.0/sync-ai-clis-aarch64-apple-darwin.tar.gz"
+      sha256 "eefb528e7eb1bf355c2cb7f3a861d5b5c0665969e884504dc05fdea1c1d362da"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.4.3/sync-ai-clis-x86_64-apple-darwin.tar.gz"
-      sha256 "18a955c77851b91ac951d37ac1849a1edf0968a5ed8f19828d54a90045fd93f0"
+      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.5.0/sync-ai-clis-x86_64-apple-darwin.tar.gz"
+      sha256 "7a8eced462f680773595c3bfccdf076d6d77f5e5883d0c67d0fd24868f4e63dd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.4.3/sync-ai-clis-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0efdaf2b1632e2ce4ae5d952cd6c83dc65fe4cb5cc8913b1290305d90e0760fd"
+      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.5.0/sync-ai-clis-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f80ff865c46c285a26ef5d6e36c46d6ea5d3abd29bc9e333aa23cd4435681cd3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.4.3/sync-ai-clis-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5f3f7d4c218469eb5050822cdc8328c32bf0b6fbf07ba9c3466dce9cced4a67c"
+      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.5.0/sync-ai-clis-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e2b8bd0804c0763b1bd32afd80240b7d67e445ebe24e183cf8a0e1875b0c86e5"
     end
   end
   license "MIT"
@@ -48,10 +48,18 @@ class SyncAiClis < Formula
   end
 
   def install
-    bin.install "sync-ai-clis" if OS.mac? && Hardware::CPU.arm?
-    bin.install "sync-ai-clis" if OS.mac? && Hardware::CPU.intel?
-    bin.install "sync-ai-clis" if OS.linux? && Hardware::CPU.arm?
-    bin.install "sync-ai-clis" if OS.linux? && Hardware::CPU.intel?
+    if OS.mac? && Hardware::CPU.arm?
+      bin.install "sync-ai-clis"
+    end
+    if OS.mac? && Hardware::CPU.intel?
+      bin.install "sync-ai-clis"
+    end
+    if OS.linux? && Hardware::CPU.arm?
+      bin.install "sync-ai-clis"
+    end
+    if OS.linux? && Hardware::CPU.intel?
+      bin.install "sync-ai-clis"
+    end
 
     install_binary_aliases!
 
