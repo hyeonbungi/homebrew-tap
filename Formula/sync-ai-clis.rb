@@ -1,25 +1,25 @@
 class SyncAiClis < Formula
   desc "Detect, install, and keep up to date multiple AI coding CLIs (Claude Code, Codex, Gemini, Kiro, Antigravity) with one command"
   homepage "https://github.com/hyeonbungi/sync-ai-clis"
-  version "0.5.0"
+  version "0.5.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.5.0/sync-ai-clis-aarch64-apple-darwin.tar.gz"
-      sha256 "eefb528e7eb1bf355c2cb7f3a861d5b5c0665969e884504dc05fdea1c1d362da"
+      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.5.1/sync-ai-clis-aarch64-apple-darwin.tar.gz"
+      sha256 "79d1bb50edb8f805b122edbce547d887c72cabb0d336d6a37dd321c8a893ffa0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.5.0/sync-ai-clis-x86_64-apple-darwin.tar.gz"
-      sha256 "7a8eced462f680773595c3bfccdf076d6d77f5e5883d0c67d0fd24868f4e63dd"
+      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.5.1/sync-ai-clis-x86_64-apple-darwin.tar.gz"
+      sha256 "54f20c71220c768e59e115a00e33e058c8a3eae515ac1d2d6b7fdf65841557a1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.5.0/sync-ai-clis-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f80ff865c46c285a26ef5d6e36c46d6ea5d3abd29bc9e333aa23cd4435681cd3"
+      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.5.1/sync-ai-clis-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "777e494a2b9d335acbdaa8f12b5d2c92a1466e037e9001f5022c942cd70d1f03"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.5.0/sync-ai-clis-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e2b8bd0804c0763b1bd32afd80240b7d67e445ebe24e183cf8a0e1875b0c86e5"
+      url "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.5.1/sync-ai-clis-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b4a9b1a1e43747ea9ffe662f99617528847c90de0d5a41efa4e5d713217b87f4"
     end
   end
   license "MIT"
